@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Coleção de Ferramentas de IA</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Ícones Lucide (substituindo os componentes React) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Estilos básicos para reset e fontes */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: inherit;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="App">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="hero-icon-wrapper">
+                    <!-- Bot icon (Lucide) -->
+                    <i data-lucide="bot" class="hero-icon" style="width: 48px; height: 48px;"></i>
+                </div>
+                <h1 class="hero-title">
+                    Minha Coleção de
+                    <span class="hero-gradient"> Ferramentas de IA</span>
+                </h1>
+                <p class="hero-description">
+                    Uma curadoria das melhores inteligências artificiais que utilizo no dia a dia.
+                    <br>
+                    Cada uma com suas especialidades e superpoderes únicos.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <!-- Zap icon (Lucide) -->
+                        <i data-lucide="zap" style="width: 20px; height: 20px;"></i>
+                        <span>9 Ferramentas</span>
+                    </div>
+                    <div class="stat-item">
+                        <!-- Sparkles icon (Lucide) -->
+                        <i data-lucide="sparkles" style="width: 20px; height: 20px;"></i>
+                        <span>Curadoria Pessoal</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Tools Grid -->
+        <section class="tools-section">
+            <div class="tools-container">
+                <div class="tools-grid">
+                    <!-- Cards de IA (Renderizados Estaticamente) -->
+
+                    <!-- Card: ChatGPT -->
+                    <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #10a37f;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar at top -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, #10a37f 0%, #10a37f80 100%);"></div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper"
+                                    style="background: linear-gradient(135deg, #10a37f20 0%, #10a37f40 100%);">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/512px-ChatGPT_logo.svg.png"
+                                        alt="ChatGPT logo" class="card-logo-img"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #10a37f; font-size: 24px; font-weight: bold;\'>C</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    ChatGPT
+                                    <i data-lucide="external-link" class="card-link-icon" style="color: #10a37f;"></i>
+                                </h2>
+                                <p class="card-description" style="color: #10a37f;">
+                                    Criatividade, conversação natural e multitarefas
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">O assistente de IA mais versátil e flexível para tarefas diversas</p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Suporte multimodal (texto, voz, imagem, vídeo)</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Memória conversacional avançada</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Ecossistema extenso de plugins</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button" style="background: #f3f4f6; color: #6b7280;">
+                                Acessar ChatGPT
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                    <!-- Card: Grok -->
+                    <a href="https://grok.com/" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #2b2b2b;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar at top -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, #3d3d3d 0%, #5e5e5e 100%);"></div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper"
+                                    style="background: linear-gradient(135deg, #d1d1cf 0%, #b8b9b6 100%);">
+                                    <img src="https://images.seeklogo.com/logo-png/61/2/grok-logo-png_seeklogo-613403.png"
+                                        alt="Grok logo" class="card-logo-img"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #e5e5e5; font-size: 24px; font-weight: bold;\'>G</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    Grok
+                                    <i data-lucide="external-link" class="card-link-icon" style="color: #e5e5e5;"></i>
+                                </h2>
+                                <p class="card-description" style="color: #bcbcbc;">
+                                    Tendências em tempo real e conteúdo de redes sociais
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">IA com acesso a dados em tempo real e personalidade conversacional</p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #bcbcbc;"></i>
+                                        <span>Integração com dados ao vivo do X (Twitter)</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #bcbcbc;"></i>
+                                        <span>Estilo conversacional e espirituoso</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #bcbcbc;"></i>
+                                        <span>Respostas atualizadas instantaneamente</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button"
+                                style="background: #f3f4f6; color: #6b7280;">
+                                Acessar Grok
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                    <!-- Card: Manus -->
+                    <a href="https://manus.im/app" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #7c3aed;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar at top -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, #7c3aed 0%, #7c3aed80 100%);"></div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper"
+                                    style="background: linear-gradient(135deg, #7c3aed20 0%, #7c3aed40 100%);">
+                                    <img src="https://manus.im/favicon.ico" alt="Manus logo" class="card-logo-img"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #7c3aed; font-size: 24px; font-weight: bold;\'>M</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    Manus
+                                    <i data-lucide="external-link" class="card-link-icon" style="color: #7c3aed;"></i>
+                                </h2>
+                                <p class="card-description" style="color: #7c3aed;">
+                                    Automação de tarefas multi-etapas e produtividade extrema
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">Agente autônomo revolucionário para execução de tarefas complexas</p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Execução autônoma de tarefas complexas</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Processamento multimodal avançado</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Integração com navegadores e editores de código</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button" style="background: #f3f4f6; color: #6b7280;">
+                                Acessar Manus
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                    <!-- Card: Claude -->
+                    <a href="https://claude.ai/new" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #d97706;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar at top -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, #d97706 0%, #d9770680 100%);"></div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper"
+                                    style="background: linear-gradient(135deg, #d9770620 0%, #d9770640 100%);">
+                                    <img src="https://claude.ai/images/claude_app_icon.png" alt="Claude logo"
+                                        class="card-logo-img"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #d97706; font-size: 24px; font-weight: bold;\'>C</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    Claude
+                                    <i data-lucide="external-link" class="card-link-icon" style="color: #d97706;"></i>
+                                </h2>
+                                <p class="card-description" style="color: #d97706;">
+                                    Análise de documentos extensos e raciocínio nuançado
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">Especialista em raciocínio profundo e escrita longa com ética</p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Janela de contexto massiva (200K+ tokens)</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Raciocínio lógico e estruturado</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Respostas éticas e balanceadas</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button" style="background: #f3f4f6; color: #6b7280;">
+                                Acessar Claude
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                    <!-- Card: Emergent -->
+                    <a href="https://app.emergent.sh/home" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #00bfff;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar at top -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, rgb(0,191,255) 0%, rgb(255,0,128) 50%, rgb(0,255,200) 100%);">
+                        </div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper"
+                                    style="background: linear-gradient(135deg, rgb(0,191,255,0.15) 0%, rgb(255,0,128,0.15) 50%, rgb(0,255,200,0.15) 100%);">
+                                    <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4"
+                                        alt="Emergent logo" class="card-logo-img"
+                                        style="width: 40px; height: 40px; border-radius: 12px; object-fit: cover; margin: 0; display: block;"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #00bfff; font-size: 24px; font-weight: bold;\'>E</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    Emergent
+                                    <i data-lucide="external-link" class="card-link-icon"></i>
+                                </h2>
+                                <p class="card-description" style="color: #00bfff;">
+                                    Desenvolvimento rápido de aplicações full-stack
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">Plataforma completa para construir aplicações com IA</p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Stack completo React + FastAPI + MongoDB</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Agentes de IA para desenvolvimento</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Deploy nativo e integração GitHub</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button" style="background: #f3f4f6; color: #6b7280;">
+                                Acessar Emergent
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                    <!-- Card: Gemini -->
+                    <a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #06b6d4;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar at top -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, #06b6d4 0%, #06b6d480 100%);"></div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper"
+                                    style="background: linear-gradient(135deg, #06b6d420 0%, #06b6d440 100%);">
+                                    <img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg"
+                                        alt="Gemini logo" class="card-logo-img"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #06b6d4; font-size: 24px; font-weight: bold;\'>G</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    Gemini
+                                    <i data-lucide="external-link" class="card-link-icon" style="color: #06b6d4;"></i>
+                                </h2>
+                                <p class="card-description" style="color: #06b6d4;">
+                                    Pesquisa avançada e integração com Google Workspace
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">IA do Google com integração profunda ao ecossistema de produtividade
+                            </p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Integração seamless com serviços Google</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Capacidades multimodais poderosas</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Busca profunda e citação de fontes</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button" style="background: #f3f4f6; color: #6b7280;">
+                                Acessar Gemini
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                    <!-- Card: Skynet -->
+                    <a href="https://skynetchat.net/" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #ef4444;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, #f87171 0%, #ef4444 50%, #dc2626 100%);"></div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper" style="background: linear-gradient(135deg, rgba(239,68,68,0.15) 0%, rgba(220,38,38,0.15) 100%); display: flex; align-items: center; justify-content: center;">
+                                    <img src="ImageSky.jpeg" alt="Skynet logo"
+                                        class="card-logo-img"
+                                        style="width: 40px; height: 40px; border-radius: 12px; object-fit: cover; display: block; margin: 0 auto;"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #ef4444; font-size: 24px; font-weight: bold;\'>S</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    Skynet
+                                    <i data-lucide="external-link" class="card-link-icon"></i>
+                                </h2>
+                                <p class="card-description" style="color: #ef4444;">
+                                    Orquestração de agentes e execução de tarefas complexas
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">Ecossistema de agentes IA com integração Web2/Web3</p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Orquestração avançada de múltiplos agentes</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Integração Web2 e Web3</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Processamento seguro com TEE</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button" style="background: #f3f4f6; color: #6b7280;">
+                                Acessar Skynet
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                    <!-- Card: DeepSeek -->
+                    <a href="https://chat.deepseek.com/" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #4285f4;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar at top -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, #4285f4 0%, #4285f480 100%);"></div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper"
+                                    style="background: linear-gradient(135deg, #4285f420 0%, #4285f440 100%);">
+                                    <img src="https://freepnglogo.com/images/all_img/deep-seek-logo-whale-1ced.png"
+                                        alt="DeepSeek logo" class="card-logo-img"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #4285f4; font-size: 24px; font-weight: bold;\'>D</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    DeepSeek
+                                    <i data-lucide="external-link" class="card-link-icon" style="color: #4285f4;"></i>
+                                </h2>
+                                <p class="card-description" style="color: #4285f4;">
+                                    Tarefas técnicas, engenharia e pesquisa científica
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">Potência em engenharia, matemática e resolução de problemas complexos
+                            </p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Raciocínio avançado para matemática</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Excelente para engenharia e código</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Processamento eficiente de dados estruturados</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button" style="background: #f3f4f6; color: #6b7280;">
+                                Acessar DeepSeek
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                    <!-- Card: Lasy AI -->
+                    <a href="https://www.lasy.ai/app" target="_blank" rel="noopener noreferrer" class="ai-card"
+                        style="--tool-color: #8b5cf6;" onmouseover="this.classList.add('hover');"
+                        onmouseout="this.classList.remove('hover');">
+
+                        <!-- Accent bar at top -->
+                        <div class="card-accent-bar"
+                            style="background: linear-gradient(90deg, #8b5cf6 0%, #8b5cf680 100%);"></div>
+
+                        <div class="card-header">
+                            <div class="flex-start-between">
+                                <div class="card-logo-wrapper"
+                                    style="background: linear-gradient(135deg, #8b5cf620 0%, #8b5cf640 100%);">
+                                    <img src="https://www.lasy.ai/favicon.ico" alt="Lasy AI logo" class="card-logo-img"
+                                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'color: #8b5cf6; font-size: 24px; font-weight: bold;\'>L</div>';">
+                                </div>
+                                <div class="card-badge" style="background: #f3f4f6; color: #6b7280;">
+                                    <i data-lucide="sparkles" class="badge-icon"></i>
+                                    IA
+                                </div>
+                            </div>
+
+                            <div>
+                                <h2 class="card-title">
+                                    Lasy AI
+                                    <i data-lucide="external-link" class="card-link-icon" style="color: #8b5cf6;"></i>
+                                </h2>
+                                <p class="card-description" style="color: #8b5cf6;">
+                                    Criação rápida de apps sem programação
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="card-text">Construtor de aplicações no-code alimentado por IA</p>
+
+                            <div class="card-features">
+                                <h4 class="features-title">Recursos Principais</h4>
+                                <ul class="features-list">
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Geração de apps por linguagem natural</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Editor visual drag-and-drop</span>
+                                    </li>
+                                    <li class="feature-item">
+                                        <i data-lucide="check" class="feature-check-icon" style="color: #9ca3af;"></i>
+                                        <span>Templates prontos para usar</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button class="card-button" style="background: #f3f4f6; color: #6b7280;">
+                                Acessar Lasy AI
+                                <i data-lucide="external-link" class="button-icon"></i>
+                            </button>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>Construído por Matheus Jorge Calegario com base na sua opnião de cada IA.</p>
+                <p class="footer-subtitle">Clique em qualquer card para acessar a ferramenta</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Script para inicializar os ícones Lucide e controlar hover -->
+    <script>
+        lucide.createIcons();
+
+        document.querySelectorAll('.ai-card').forEach(card => {
+            const toolColor = getComputedStyle(card).getPropertyValue('--tool-color').trim();
+            const accentBar = card.querySelector('.card-accent-bar');
+            const badge = card.querySelector('.card-badge');
+            const button = card.querySelector('.card-button');
+            const checkIcons = card.querySelectorAll('.feature-check-icon');
+            const title = card.querySelector('.card-title');
+            const description = card.querySelector('.card-description');
+            const linkIcon = card.querySelector('.card-link-icon');
+
+            // Detectar cards especiais
+            const isEmergent = title.textContent.trim() === 'Emergent';
+            const isSkynet = title.textContent.trim() === 'Skynet';
+
+            card.addEventListener('mouseenter', () => {
+                // Fundo e borda
+                card.style.borderColor = toolColor;
+                card.style.background = `linear-gradient(135deg, ${toolColor}08 0%, ${toolColor}15 100%)`;
+
+                // Accent bar
+                accentBar.style.transform = 'scaleX(1)';
+
+                // Badge
+                badge.style.background = isEmergent || isSkynet 
+                    ? `linear-gradient(135deg, ${toolColor} 0%, ${toolColor}dd 100%)` 
+                    : toolColor;
+                badge.style.color = 'white';
+
+                // Botão
+                if (isEmergent) {
+                    button.style.background = 'linear-gradient(90deg, rgb(0,191,255) 0%, rgb(255,0,128) 50%, rgb(0,255,200) 100%)';
+                } else if (isSkynet) {
+                    button.style.background = 'linear-gradient(90deg, #f87171 0%, #ef4444 50%, #dc2626 100%)';
+                } else {
+                    button.style.background = `linear-gradient(135deg, ${toolColor} 0%, ${toolColor}dd 100%)`;
+                }
+                button.style.color = 'white';
+
+                // Ícones de check
+                checkIcons.forEach((icon, index) => {
+                    if (isEmergent) {
+                        const colors = ['rgb(0,191,255)', 'rgb(255,0,128)', 'rgb(0,255,200)'];
+                        icon.style.color = colors[index] || toolColor;
+                    } else if (isSkynet) {
+                        icon.style.color = '#ef4444';
+                    } else {
+                        icon.style.color = toolColor;
+                    }
+                });
+
+                // Título e descrição com gradiente
+                if (isEmergent) {
+                    description.style.background = 'linear-gradient(90deg, rgb(0,191,255), rgb(255,0,128), rgb(0,255,200))';
+                    description.style.webkitBackgroundClip = 'text';
+                    description.style.webkitTextFillColor = 'transparent';
+                    linkIcon.style.background = 'linear-gradient(90deg, rgb(0,191,255), rgb(255,0,128), rgb(0,255,200))';
+                    linkIcon.style.webkitBackgroundClip = 'text';
+                    linkIcon.style.webkitTextFillColor = 'transparent';
+                } else if (isSkynet) {
+                    description.style.background = 'linear-gradient(90deg, #f87171, #ef4444, #dc2626)';
+                    description.style.webkitBackgroundClip = 'text';
+                    description.style.webkitTextFillColor = 'transparent';
+                    linkIcon.style.background = 'linear-gradient(90deg, #f87171, #ef4444, #dc2626)';
+                    linkIcon.style.webkitBackgroundClip = 'text';
+                    linkIcon.style.webkitTextFillColor = 'transparent';
+                } else {
+                    description.style.color = toolColor;
+                    linkIcon.style.color = toolColor;
+                }
+            });
+
+            card.addEventListener('mouseleave', () => {
+                // Reset total
+                card.style.borderColor = 'transparent';
+                card.style.background = 'white';
+                accentBar.style.transform = 'scaleX(0)';
+                badge.style.background = '#f3f4f6';
+                badge.style.color = '#6b7280';
+                button.style.background = '#f3f4f6';
+                button.style.color = '#6b7280';
+                checkIcons.forEach(icon => icon.style.color = '#9ca3af');
+                description.style.color = '';
+                description.style.background = '';
+                description.style.webkitBackgroundClip = '';
+                description.style.webkitTextFillColor = '';
+                linkIcon.style.color = '';
+                linkIcon.style.background = '';
+                linkIcon.style.webkitBackgroundClip = '';
+                linkIcon.style.webkitTextFillColor = '';
+            });
+        });
+    </script>
+</body>
+
+</html>

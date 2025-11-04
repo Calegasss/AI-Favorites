@@ -1,0 +1,435 @@
+/* Estilos do App.js (app.css original) */
+
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 50%, #fafafa 100%);
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 80px 20px 60px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  border-radius: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 40px rgba(59, 130, 246, 0.3);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.hero-icon {
+  color: white;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #1f2937;
+  letter-spacing: -0.02em;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+}
+
+.hero-description {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: #6b7280;
+  margin-bottom: 32px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: center;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #4b5563;
+  padding: 12px 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.stat-item svg {
+  color: #3b82f6;
+}
+
+/* Tools Section */
+.tools-section {
+  padding: 80px 20px;
+}
+
+.tools-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 32px;
+}
+
+/* Footer */
+.footer {
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+  color: #6b7280;
+}
+
+.footer-content p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.footer-subtitle {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+/* Estilos do AICard.jsx (Convertidos de Tailwind/Componentes) */
+
+.ai-card {
+  /* group relative overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 cursor-pointer border-2 */
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent; /* Cor inicial transparente */
+  border-radius: 0.5rem; /* Equivalente a rounded-xl ou similar */
+  background-color: white;
+  display: flex; /* changed: make card a column flex container */
+  flex-direction: column; /* stack header + content */
+}
+
+.ai-card:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* shadow-2xl */
+  transform: translateY(-8px); /* -translate-y-2 (aprox. 8px) */
+}
+
+/* Estilos dinâmicos de hover são tratados pelo script JS no index.html */
+
+/* Accent bar at top */
+.card-accent-bar {
+  /* absolute top-0 left-0 right-0 h-1 transition-all duration-300 */
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px; /* h-1 */
+  transition: all 0.3s ease;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+/* CardHeader */
+.card-header {
+  /* space-y-4 */
+  padding: 24px; /* Equivalente a p-6 ou similar */
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* space-y-4 */
+}
+
+.flex-start-between {
+  /* flex items-start justify-between */
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+/* Logo Wrapper */
+.card-logo-wrapper {
+  /* w-16 h-16 rounded-xl flex items-center justify-center overflow-hidden shadow-lg transition-all duration-300 group-hover:scale-110 group-hover:shadow-xl */
+  width: 64px; /* w-16 */
+  height: 64px; /* h-16 */
+  border-radius: 12px; /* rounded-xl */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+  transition: all 0.3s ease;
+}
+
+.ai-card:hover .card-logo-wrapper {
+  transform: scale(1.1); /* group-hover:scale-110 */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* group-hover:shadow-xl */
+}
+
+.card-logo-img {
+  /* w-10 h-10 object-contain */
+  width: 40px; /* w-10 */
+  height: 40px; /* h-10 */
+  object-fit: contain;
+}
+
+/* Badge */
+.card-badge {
+  /* variant="secondary" transition-all duration-300 */
+  display: flex;
+  align-items: center;
+  padding: 4px 12px; /* px-3 py-1 */
+  border-radius: 9999px; /* rounded-full */
+  font-size: 0.75rem; /* text-xs */
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.badge-icon {
+  /* w-3 h-3 mr-1 */
+  width: 12px;
+  height: 12px;
+  margin-right: 4px;
+}
+
+/* CardTitle */
+.card-title {
+  /* text-2xl mb-2 flex items-center gap-2 */
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700;
+  margin-bottom: 8px; /* mb-2 */
+  display: flex;
+  align-items: center;
+  gap: 8px; /* gap-2 */
+  color: #1f2937;
+}
+
+.card-link-icon {
+  /* w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 */
+  width: 16px;
+  height: 16px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.ai-card:hover .card-link-icon {
+  opacity: 1; /* group-hover:opacity-100 */
+}
+
+/* CardDescription */
+.card-description {
+  /* text-base font-medium */
+  font-size: 1rem; /* text-base */
+  font-weight: 500;
+}
+
+/* CardContent */
+.card-content {
+  /* space-y-4 */
+  padding: 0 24px 24px 24px; /* p-6, mas ajustado para não ter padding-top */
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* space-y-4 */
+  flex: 1; /* allow content to grow and fill card height */
+  justify-content: space-between; /* push button to bottom */
+}
+
+.card-text {
+  /* text-gray-600 leading-relaxed */
+  color: #4b5563; /* text-gray-600 */
+  line-height: 1.625; /* leading-relaxed */
+  font-size: 1rem;
+}
+
+/* Features */
+.card-features {
+  /* space-y-2 */
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* space-y-2 */
+}
+
+.features-title {
+  /* text-sm font-semibold text-gray-700 uppercase tracking-wide */
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 600;
+  color: #374151; /* text-gray-700 */
+  text-transform: uppercase;
+  letter-spacing: 0.05em; /* tracking-wide */
+}
+
+.features-list {
+  /* space-y-2 */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* space-y-2 */
+}
+
+.feature-item {
+  /* flex items-start gap-2 text-sm text-gray-600 */
+  display: flex;
+  align-items: flex-start;
+  gap: 8px; /* gap-2 */
+  font-size: 0.875rem; /* text-sm */
+  color: #4b5563; /* text-gray-600 */
+}
+
+.feature-check-icon {
+  /* w-4 h-4 mt-0.5 flex-shrink-0 transition-colors duration-300 */
+  width: 16px;
+  height: 16px;
+  margin-top: 2px; /* mt-0.5 */
+  flex-shrink: 0;
+  transition: color 0.3s ease;
+}
+
+/* Button */
+.card-button {
+  /* w-full transition-all duration-300 font-semibold shadow-md hover:shadow-lg */
+  width: 100%;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.05); /* shadow-md */
+  padding: 12px 16px; /* py-3 px-4 */
+  border-radius: 0.5rem; /* rounded-lg */
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-button:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1); /* hover:shadow-lg */
+}
+
+.button-icon {
+  /* w-4 h-4 ml-2 */
+  width: 16px;
+  height: 16px;
+  margin-left: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-description {
+    font-size: 1.1rem;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .tools-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .tools-section {
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    padding: 60px 20px 40px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-icon-wrapper {
+    width: 64px;
+    height: 64px;
+  }
+
+  .hero-icon {
+    width: 32px;
+    height: 32px;
+  }
+}
